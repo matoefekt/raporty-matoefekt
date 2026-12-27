@@ -1,0 +1,32 @@
+czesc_raportu;cecha;liczba;proba;zrodlo
+Wersje językowe;Wersja niemiecka;29;59;pomiar MaTo Efekt, 25.12.2026
+Wersje językowe;Znacznik hreflang dla niemieckiego;21;59;pomiar MaTo Efekt, 25.12.2026
+Wersje językowe;Wersja niemiecka bez hreflang;8;59;pomiar MaTo Efekt, 25.12.2026
+Wersje językowe;Osobny adres .de;4;59;pomiar MaTo Efekt, 25.12.2026
+Wersje językowe;Wersja skandynawska;7;59;pomiar MaTo Efekt, 25.12.2026
+Strona niemiecka;Tytuł strony po niemiecku;17;24;pomiar MaTo Efekt, 25.12.2026
+Strona niemiecka;Poprawny język w kodzie strony;19;24;pomiar MaTo Efekt, 25.12.2026
+Strona niemiecka;Jakakolwiek cena;9;24;pomiar MaTo Efekt, 25.12.2026
+Strona niemiecka;Konfigurator albo kalkulator;6;24;pomiar MaTo Efekt, 25.12.2026
+Strona niemiecka;Cena w euro;4;24;pomiar MaTo Efekt, 25.12.2026
+Strona niemiecka;Zakładka Impressum;4;24;pomiar MaTo Efekt, 25.12.2026
+Strona niemiecka;Niemiecki numer telefonu;4;24;pomiar MaTo Efekt, 25.12.2026
+Oczami klienta;Realizacje albo galeria;54;59;pomiar MaTo Efekt, 25.12.2026
+Oczami klienta;Technologia, dane techniczne albo PDF;41;59;pomiar MaTo Efekt, 25.12.2026
+Oczami klienta;Formularz zapytania na stronie głównej;32;59;pomiar MaTo Efekt, 25.12.2026
+Oczami klienta;Wersja niemiecka;29;59;pomiar MaTo Efekt, 25.12.2026
+Oczami klienta;Cena na stronie;22;59;pomiar MaTo Efekt, 25.12.2026
+Oczami klienta;Rynki zagraniczne wymienione na stronie głównej;22;59;pomiar MaTo Efekt, 25.12.2026
+Oczami klienta;Konfigurator albo kalkulator;11;59;pomiar MaTo Efekt, 25.12.2026
+Oczami klienta;Wersja skandynawska;7;59;pomiar MaTo Efekt, 25.12.2026
+Oczami klienta;Telefon z numerem niemieckim lub skandynawskim;5;59;pomiar MaTo Efekt, 25.12.2026
+Oczami klienta;Certyfikaty i normy;5;59;pomiar MaTo Efekt, 25.12.2026
+Oczami klienta;Cena w euro albo w koronach;4;59;pomiar MaTo Efekt, 25.12.2026
+Oczami klienta;Impressum w wersji niemieckiej;4;59;pomiar MaTo Efekt, 25.12.2026
+Robots.txt;bez żadnej reguły dla botów AI;49;59;pomiar MaTo Efekt, 25.12.2026
+Robots.txt;z osobnymi regułami dla botów AI, bez blokady;2;59;pomiar MaTo Efekt, 25.12.2026
+Robots.txt;z blokadą co najmniej jednego bota AI;6;59;pomiar MaTo Efekt, 25.12.2026
+Robots.txt;bez pliku robots.txt;2;59;pomiar MaTo Efekt, 25.12.2026
+Robots.txt;plik llms.txt;14;59;pomiar MaTo Efekt, 25.12.2026
+Skład próby;Domy modułowe, mobilne i kontenerowe;38;59;pomiar MaTo Efekt, 25.12.2026
+Skład próby;Domy szkieletowe i panelowe z prefabrykacji;21;59;pomiar MaTo Efekt, 25.12.2026
