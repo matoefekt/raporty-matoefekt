@@ -1,0 +1,15 @@
+wskaznik;firm_z_cecha;firm_zmierzonych;zrodlo
+Brak jakiejkolwiek reguły dla botów AI w robots.txt;92;100;pomiar MaTo Efekt, 25.12.2026
+Pełna blokada co najmniej jednego bota AI;7;100;pomiar MaTo Efekt, 25.12.2026
+Blokada botów wyszukiwarek AI (OAI-SearchBot, ChatGPT-User, PerplexityBot);0;100;pomiar MaTo Efekt, 25.12.2026
+Brak czytelnego robots.txt;4;100;pomiar MaTo Efekt, 25.12.2026
+Plik llms.txt;17;100;pomiar MaTo Efekt, 25.12.2026
+Dane uporządkowane JSON-LD;64;100;pomiar MaTo Efekt, 25.12.2026
+Opis firmy jako Organization;52;100;pomiar MaTo Efekt, 25.12.2026
+Brak jakichkolwiek danych uporządkowanych;31;100;pomiar MaTo Efekt, 25.12.2026
+Wersja obcojęzyczna obok polskiej;90;100;pomiar MaTo Efekt, 25.12.2026
+Wersja obcojęzyczna bez hreflang;30;90;pomiar MaTo Efekt, 25.12.2026
+Brak nagłówka H1;38;100;pomiar MaTo Efekt, 25.12.2026
+Brak opisu meta;28;100;pomiar MaTo Efekt, 25.12.2026
+Brak adresu kanonicznego;25;100;pomiar MaTo Efekt, 25.12.2026
+Komplet: opis meta, jeden H1, canonical, Organization;29;100;pomiar MaTo Efekt, 25.12.2026
