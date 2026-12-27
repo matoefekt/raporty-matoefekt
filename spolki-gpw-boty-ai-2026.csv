@@ -1,0 +1,13 @@
+wskaznik;spolek_z_cecha;spolek_zmierzonych;procent;zrodlo
+Pełna blokada co najmniej jednego bota AI w robots.txt;3;58;5;pomiar MaTo Efekt, 25.12.2026
+Pełna blokada botów wyszukiwarek AI (OAI-SearchBot, ChatGPT-User, PerplexityBot);0;58;0;pomiar MaTo Efekt, 25.12.2026
+Jakakolwiek osobna reguła dla bota AI;8;58;14;pomiar MaTo Efekt, 25.12.2026
+Osobna reguła wpuszczająca boty wyszukiwarek AI;5;58;9;pomiar MaTo Efekt, 25.12.2026
+Content-Signal w robots.txt;4;58;7;pomiar MaTo Efekt, 25.12.2026
+Plik llms.txt;14;57;25;pomiar MaTo Efekt, 25.12.2026
+Dane uporządkowane JSON-LD na stronie głównej;33;55;60;pomiar MaTo Efekt, 25.12.2026
+Spółka opisana jako organizacja (schema.org);24;55;44;pomiar MaTo Efekt, 25.12.2026
+Brak nagłówka H1;15;55;27;pomiar MaTo Efekt, 25.12.2026
+Więcej niż jeden H1;11;55;20;pomiar MaTo Efekt, 25.12.2026
+Brak opisu meta;11;55;20;pomiar MaTo Efekt, 25.12.2026
+Porównanie: polskie strony blokujące roboty AI;;1111;14,4;Zyte, State of Web Access 2026, zyte.com/sowa/2026/geo/country/eu-pl
